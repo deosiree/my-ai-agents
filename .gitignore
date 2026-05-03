@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+bu_env/
+.venv/
+ENV/
+env/
+browse_env/
+
+# IDEs / editors
+.idea/
+.vscode/
+.cursor/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Secrets / local config
+.env
+.env.*
+.env_*
+!.env.example
+__pycache__/
+.langgraph_api/
+
+# Local FAQ extraction data (not pushed)
+lessons/1.8 Conclusion/gen-faq-basedExtraction/data/AI/
